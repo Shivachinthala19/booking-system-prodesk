@@ -1,0 +1,16 @@
+/* src/styles/variables.css */
+:root {
+    --color-bg: #f5f5f5;
+    /* subtle light gray */
+    --color-surface: #ffffff;
+    /* cards / panels */
+    --color-primary: #222222;
+    /* main text / icons (dark) */
+    --color-muted: #777777;
+    /* secondary text */
+    --color-error: #c62828;
+    /* error red */
+    --spacing-unit: 16px;
+    --radius: 4px;
+    --font-family: 'Inter', system-ui, sans-serif;
+}
